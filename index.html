@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites - Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Delicious Bites</div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#deals">Deals</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li id="authSection">
+                    <a href="auth.html" class="btn-login">Login</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Delicious Bites</h1>
+            <p>Experience the finest culinary delights</p>
+            <a href="#menu" class="btn">View Menu</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>Welcome to Delicious Bites, where culinary excellence meets warm hospitality. Since our
+                        establishment, we've been committed to serving the finest dishes crafted with passion and the
+                        freshest ingredients.</p>
+                    <p>Our chefs blend traditional techniques with modern innovation to create unforgettable dining
+                        experiences. Every dish tells a story, and we invite you to be part of ours.</p>
+                    <a href="#menu" class="btn">Explore Menu</a>
+                </div>
+                <div class="about-image">
+                    <img src="images/hero-bg.jpg" alt="Restaurant Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="images/pizza.jpg" alt="Pizza">
+                    <div class="menu-item-content">
+                        <h3>Signature Pizza</h3>
+                        <p>Wood-fired pizza with fresh mozzarella, tomatoes, and basil</p>
+                        <span class="price">$18.99</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/salad.jpg" alt="Salad">
+                    <div class="menu-item-content">
+                        <h3>Mediterranean Salad</h3>
+                        <p>Fresh greens with feta cheese, olives, and balsamic dressing</p>
+                        <span class="price">$12.99</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/pasta.jpg" alt="Pasta">
+                    <div class="menu-item-content">
+                        <h3>Creamy Pasta</h3>
+                        <p>Fresh pasta with creamy alfredo sauce and grilled chicken</p>
+                        <span class="price">$16.99</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/salmon.jpg" alt="Salmon">
+                    <div class="menu-item-content">
+                        <h3>Grilled Salmon</h3>
+                        <p>Atlantic salmon with roasted vegetables and lemon butter</p>
+                        <span class="price">$24.99</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/burger.jpg" alt="Burger">
+                    <div class="menu-item-content">
+                        <h3>Gourmet Burger</h3>
+                        <p>Premium beef patty with caramelized onions and special sauce</p>
+                        <span class="price">$15.99</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/burger.jpg" alt="Dessert">
+                    <div class="menu-item-content">
+                        <h3>Chocolate Delight</h3>
+                        <p>Rich chocolate cake with vanilla ice cream</p>
+                        <span class="price">$8.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section id="deals">
+        <div class="container">
+            <h2 class="section-title">Special Deals</h2>
+            <div class="deals-grid">
+                <div class="deal-card featured">
+                    <div class="deal-badge">Best Seller</div>
+                    <img src="images/pizza.jpg" alt="Family Deal">
+                    <div class="deal-content">
+                        <h3>Family Feast</h3>
+                        <p>2 Large Pizzas + Garlic Bread + 1.5L Drink</p>
+                        <div class="deal-price">
+                            <span class="old-price">$45.99</span>
+                            <span class="new-price">$32.99</span>
+                        </div>
+                        <div class="deal-discount">Save 28%</div>
+                        <button class="btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="deal-card">
+                    <div class="deal-badge hot">Hot Deal</div>
+                    <img src="images/burger.jpg" alt="Burger Combo">
+                    <div class="deal-content">
+                        <h3>Burger Combo</h3>
+                        <p>2 Gourmet Burgers + Fries + 2 Soft Drinks</p>
+                        <div class="deal-price">
+                            <span class="old-price">$28.99</span>
+                            <span class="new-price">$21.99</span>
+                        </div>
+                        <div class="deal-discount">Save 24%</div>
+                        <button class="btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="deal-card">
+                    <div class="deal-badge">Weekend Special</div>
+                    <img src="images/salad.jpg" alt="Brunch Deal">
+                    <div class="deal-content">
+                        <h3>Brunch Special</h3>
+                        <p>Breakfast Platter + Coffee + Fresh Juice</p>
+                        <div class="deal-price">
+                            <span class="old-price">$19.99</span>
+                            <span class="new-price">$14.99</span>
+                        </div>
+                        <div class="deal-discount">Save 25%</div>
+                        <button class="btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="deal-card">
+                    <img src="images/pasta.jpg" alt="Pasta Deal">
+                    <div class="deal-content">
+                        <h3>Pasta Paradise</h3>
+                        <p>2 Pasta Dishes + Garlic Bread + Dessert</p>
+                        <div class="deal-price">
+                            <span class="old-price">$36.99</span>
+                            <span class="new-price">$27.99</span>
+                        </div>
+                        <div class="deal-discount">Save 24%</div>
+                        <button class="btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="deal-card">
+                    <div class="deal-badge hot">Limited Time</div>
+                    <img src="images/salmon.jpg" alt="Sushi Deal">
+                    <div class="deal-content">
+                        <h3>Sushi Platter</h3>
+                        <p>24 Pieces Mixed Sushi + Miso Soup + Edamame</p>
+                        <div class="deal-price">
+                            <span class="old-price">$42.99</span>
+                            <span class="new-price">$34.99</span>
+                        </div>
+                        <div class="deal-discount">Save 19%</div>
+                        <button class="btn">Order Now</button>
+                    </div>
+                </div>
+                <div class="deal-card">
+                    <img src="images/burger.jpg" alt="Dessert Deal">
+                    <div class="deal-content">
+                        <h3>Sweet Treats</h3>
+                        <p>3 Desserts of Your Choice + 2 Coffees</p>
+                        <div class="deal-price">
+                            <span class="old-price">$24.99</span>
+                            <span class="new-price">$18.99</span>
+                        </div>
+                        <div class="deal-discount">Save 24%</div>
+                        <button class="btn">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/pizza.jpg" alt="Food 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/burger.jpg" alt="Food 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/pasta.jpg" alt="Food 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/salmon.jpg" alt="Food 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/salad.jpg" alt="Food 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/chef-david.jpg" alt="Food 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team">
+        <div class="container">
+            <h2 class="section-title">Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="images/chef-michael.jpg" alt="Chef 1">
+                    <h3>Chef Michael Rodriguez</h3>
+                    <p>Head Chef</p>
+                </div>
+                <div class="team-member">
+                    <img src="images/chef-sarah.jpg" alt="Chef 2">
+                    <h3>Chef Sarah Thompson</h3>
+                    <p>Pastry Chef</p>
+                </div>
+                <div class="team-member">
+                    <img src="images/gallery-special.jpg" alt="Chef 3">
+                    <h3>Chef David Chen</h3>
+                    <p>Sous Chef</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Phone Number" required>
+                        <textarea placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <div>
+                            <strong>Address</strong>
+                            <p>123 Culinary Street, Food District, Lahore, Punjab</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <div>
+                            <strong>Phone</strong>
+                            <p>+92 300 1234567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>info@deliciousbites.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>🕐</span>
+                        <div>
+                            <strong>Hours</strong>
+                            <p>Mon - Sun: 11:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Delicious Bites Restaurant. All rights reserved.</p>
+        <p>Crafted with ❤️ for food lovers</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
